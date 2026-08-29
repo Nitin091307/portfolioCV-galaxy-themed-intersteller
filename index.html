@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nitin Dubey | AI/ML Engineer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Nitin Dubey - AI/ML Engineer & Embedded Systems Developer. Powered by interactive Three.js Gargantua black hole and rotating spiral galaxy simulation." />
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Background Canvas and Cosmic overlays -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="glow-overlay"></div>
+    <div class="scanlines"></div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="logo"><span class="logo-icon">✦</span><span>Nitin</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="Nitin_Dubey_CV.pdf" target="_blank" class="resume-nav-link">Resume 📄</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#home" onclick="closeMobileNav()">Home</a>
+        <a href="#about" onclick="closeMobileNav()">About</a>
+        <a href="#skills" onclick="closeMobileNav()">Skills</a>
+        <a href="#education" onclick="closeMobileNav()">Education</a>
+        <a href="#projects" onclick="closeMobileNav()">Projects</a>
+        <a href="#certificates" onclick="closeMobileNav()">Certificates</a>
+        <a href="#achievements" onclick="closeMobileNav()">Achievements</a>
+        <a href="#contact" onclick="closeMobileNav()">Contact</a>
+        <a href="Nitin_Dubey_CV.pdf" target="_blank" onclick="closeMobileNav()">Resume 📄</a>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="content">
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <span class="hero-badge">✦ Welcome to My Universe</span>
+            <h1>I'm <span class="highlight">Nitin Dubey</span></h1>
+            <h2>AI/ML Engineer in Progress</h2>
+            <p>Building intelligent software with AI, learning in public, one project at a time.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Let's Connect</a>
+                <a href="#projects" class="btn-secondary">View My Work</a>
+                <a href="Nitin_Dubey_CV.pdf" target="_blank" class="btn-secondary">📄 View CV / Resume</a>
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/Nitin091307" target="_blank" rel="noopener" title="GitHub">🐙</a>
+                <a href="https://www.linkedin.com/in/nitin-dubey-baabb937b/" target="_blank" rel="noopener"
+                    title="LinkedIn">🔗</a>
+                <a href="mailto:nitindubey24262426@gmail.com" title="Email">✉️</a>
+            </div>
+            <div class="scroll-indicator">⌄</div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <h2 class="section-title"><span>About Me</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Get to know me better</p>
+            <div class="about-grid">
+                <div class="about-left-col">
+                    <div class="about-image">
+                        <div class="profile-wrapper" id="profilePlaceholder">
+                            <img src="profile.jpg" alt="Nitin Dubey" class="profile-avatar" />
+                            <div class="vignette"></div>
+                        </div>
+                        <div class="ring"></div>
+                    </div>
+                    <div class="about-cv-card">
+                        <a href="Nitin_Dubey_CV.pdf" target="_blank" class="cert-img-link">
+                            <div class="cert-img-container">
+                                <img src="cv_preview.png" alt="Nitin Dubey Curriculum Vitae" class="cert-img-preview" />
+                            </div>
+                        </a>
+                        <div class="cert-card-content">
+                            <div class="cert-icon">📄</div>
+                            <div class="cert-title">Curriculum Vitae (CV)</div>
+                            <div class="cert-issuer">Official Resume</div>
+                            <div class="cv-actions">
+                                <a href="Nitin_Dubey_CV.pdf" target="_blank" class="btn-primary">👁️ View</a>
+                                <a href="Nitin_Dubey_CV.pdf" download="Nitin_Dubey_CV.pdf" class="btn-secondary">📥
+                                    Download</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Building the Future with AI</h3>
+                    <p>I'm an aspiring AI/ML engineer who enjoys turning ideas into working software. I'm currently
+                        pursuing my B.Tech in Computer Science with a specialization in AI &amp; ML at Lovely
+                        Professional University.</p>
+                    <p>I spend most of my time building practical projects, sharpening my problem-solving skills, and
+                        learning new tools in public as I go. I care about writing clean, thoughtful code and
+                        understanding systems deeply rather than just getting them to work.</p>
+                    <div class="about-tags">
+                        <span>🧠 AI/ML Enthusiast</span>
+                        <span>💻 Problem Solver</span>
+                        <span>🚀 Fast Learner</span>
+                        <span>🔬 Research Oriented</span>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card" data-val="8.38">
+                            <div class="number">8.38</div>
+                            <div class="label">CGPA</div>
+                        </div>
+                        <div class="stat-card" data-val="6">
+                            <div class="number">6+</div>
+                            <div class="label">Projects</div>
+                        </div>
+                        <div class="stat-card" data-val="10">
+                            <div class="number">10+</div>
+                            <div class="label">Certificates</div>
+                        </div>
+                        <div class="stat-card" data-val="30">
+                            <div class="number">Top 30</div>
+                            <div class="label">CodeXtreme 4.0</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section" id="skills">
+            <h2 class="section-title"><span>Skills &amp; Technologies</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">The technologies I use to build AI-powered software and solve real-world
+                problems</p>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>💻 Programming Languages</h4>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>C</span>
+                        <span>C++</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>⚡ Frameworks &amp; Technologies</h4>
+                    <div class="skill-tags">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>🗄️ Databases &amp; Tools</h4>
+                    <div class="skill-tags">
+                        <span>MySQL</span>
+                        <span>PostgreSQL</span>
+                        <span>MongoDB</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Figma</span>
+                        <span>Postman</span>
+                        <span>n8n</span>
+                        <span>Mythril</span>
+                        <span>Lovable</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>🤝 Soft Skills</h4>
+                    <div class="skill-tags">
+                        <span>Problem Solving</span>
+                        <span>Team Collaboration</span>
+                        <span>Time Management</span>
+                        <span>Adaptability</span>
+                        <span>Communication</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section" id="education">
+            <h2 class="section-title"><span>Education</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">My academic journey</p>
+            <div class="education-list">
+                <div class="edu-item">
+                    <div class="edu-left">
+                        <h4>Lovely Professional University</h4>
+                        <p>Bachelor of Technology — CSE (AI/ML Specialization)</p>
+                        <div class="edu-detail">📍 Phagwara, Punjab • Semester 1: 8.47 • Semester 2: 8.31</div>
+                        <div class="edu-detail">📚 Currently in 3rd Semester (2nd Year)</div>
+                    </div>
+                    <div class="edu-right">
+                        <div class="edu-grade">8.38</div>
+                        <div class="edu-period">Aug 2025 – July 2029</div>
+                    </div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-left">
+                        <h4>DAV Senior Secondary Public School</h4>
+                        <p>Higher Secondary Education (12th)</p>
+                        <div class="edu-detail">📍 Ambota, Una, Himachal Pradesh • CBSE Board</div>
+                    </div>
+                    <div class="edu-right">
+                        <div class="edu-grade">77%</div>
+                        <div class="edu-period">May 2022 – Mar 2024</div>
+                    </div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-left">
+                        <h4>DAV Senior Secondary Public School</h4>
+                        <p>Secondary Education (10th)</p>
+                        <div class="edu-detail">📍 Ambota, Una, Himachal Pradesh • CBSE Board</div>
+                    </div>
+                    <div class="edu-right">
+                        <div class="edu-grade">76%</div>
+                        <div class="edu-period">Jun 2020 – Mar 2021</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+            <h2 class="section-title"><span>Projects</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">A collection of production-grade software, AI experiments, and full-stack
+                platforms</p>
+            <div class="projects-grid">
+
+                <!-- Project 1: E-Skin -->
+                <div class="project-card">
+                    <div class="project-header-row">
+                        <span class="project-icon-badge">⚡</span>
+                        <div class="project-title">Low-Cost E-Skin Pressure Mapping System</div>
+                    </div>
+                    <div class="project-desc">Engineered an 8×8 (64-point) tactile sensor array using copper tape and
+                        Velostat piezoresistive material. Achieved pressure sensing with latency as low as 1–5ms and
+                        accuracy up to 98.87%.</div>
+
+                    <!-- Dynamic Grid schematic inside card -->
+                    <div class="card-grid-preview">
+                        <div class="preview-tactile-matrix">
+                            <span class="preview-dot p-red"></span>
+                            <span class="preview-dot"></span>
+                            <span class="preview-dot p-gold"></span>
+                            <span class="preview-dot"></span>
+                            <span class="preview-dot"></span>
+                            <span class="preview-dot p-yellow"></span>
+                            <span class="preview-dot"></span>
+                            <span class="preview-dot"></span>
+                        </div>
+                    </div>
+
+                    <div class="project-tech">
+                        <span>ESP32</span>
+                        <span>Arduino</span>
+                        <span>Python</span>
+                        <span>Velostat</span>
+                        <span>Copper Tape</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Nitin091307/project-launchpad-98" target="_blank" rel="noopener">🔗
+                            GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Robotic Eye -->
+                <div class="project-card">
+                    <div class="project-header-row">
+                        <span class="project-icon-badge">👁️</span>
+                        <div class="project-title">ESP32-Powered Robotic Eye</div>
+                    </div>
+                    <div class="project-desc">Built a low-cost pan-tilt robotic vision system using ESP32-CAM and servo
+                        motors, achieving smooth tracking with minimal latency for embedded AI applications.</div>
+
+                    <!-- Sim tracking window inside card -->
+                    <div class="card-radar-preview">
+                        <div class="radar-scanline"></div>
+                        <div class="radar-box"></div>
+                    </div>
+
+                    <div class="project-tech">
+                        <span>ESP32-CAM</span>
+                        <span>Arduino</span>
+                        <span>Embedded C</span>
+                        <span>Servo Motors</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Nitin091307/project-launchpad-98" target="_blank" rel="noopener">🔗
+                            GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 3: DataFilter Pro -->
+                <div class="project-card">
+                    <div class="project-header-row">
+                        <span class="project-icon-badge">📊</span>
+                        <div class="project-title">DataFilter Pro</div>
+                    </div>
+                    <div class="project-desc">Developed an data filter desktop application suggesting applicable filters
+                        based on structure analysis. Streamlines datasets filtering workflow for non-technical users.
+                    </div>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>CustomTkinter</span>
+                        <span>pandas</span>
+                        <span>NumPy</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Nitin091307/datafiltersuggbypandas" target="_blank"
+                            rel="noopener">🔗 GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Mental Health Companion -->
+                <div class="project-card">
+                    <div class="project-header-row">
+                        <span class="project-icon-badge">🧠</span>
+                        <div class="project-title">Mental Health Companion App</div>
+                    </div>
+                    <div class="project-desc">Designed and developed a mental wellness application providing users with
+                        daily mood tracking, guided exercises, and personalized wellness recommendations.</div>
+
+                    <div class="project-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>Tailwind CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Nitin091307/Mentalhealthcompanionapp" target="_blank"
+                            rel="noopener">🔗 GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 5: LPU Demo Web -->
+                <div class="project-card">
+                    <div class="project-header-row">
+                        <span class="project-icon-badge">🚀</span>
+                        <div class="project-title">LPU School of AI — Demo Site</div>
+                    </div>
+                    <div class="project-desc">Architected a promotional website for LPU's School of AI featuring
+                        immersive Three.js animations, 3D visualizations, and interactive elements.</div>
+
+                    <div class="project-tech">
+                        <span>Three.js</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Nitin091307/SCHOOL-LPU-web" target="_blank" rel="noopener">🔗
+                            GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 6: Mythril AI Automation -->
+                <div class="project-card">
+                    <div class="project-header-row">
+                        <span class="project-icon-badge">🤖</span>
+                        <div class="project-title">Project Launchpad-98 — AI Automation</div>
+                    </div>
+                    <div class="project-desc">Deployed and optimized the Mythril 7B language model locally using Ollama
+                        for automated AI-powered task execution with remote automation capabilities.</div>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Mythril 7B</span>
+                        <span>Ollama</span>
+                        <span>n8n</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Nitin091307/project-launchpad-98" target="_blank" rel="noopener">🔗
+                            GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section class="section" id="certificates">
+            <h2 class="section-title"><span>Certificates</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Continuous learning journey through industry-recognized certifications</p>
+            <div class="certificates-grid">
+                <div class="cert-card">
+                    <a href="saylor_ai.jpg" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="saylor_ai.jpg" alt="CS205 Certificate" class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">📜</div>
+                        <div class="cert-title">CS205: Building with Artificial Intelligence</div>
+                        <div class="cert-issuer">Saylor Academy • 94.12%</div>
+                        <span class="cert-date">November 2025 • 48 Hours</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="codextreme_cert.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="codextreme_cert.png" alt="CodeXtreme 4.0 Certificate" class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🏆</div>
+                        <div class="cert-title">CodeXtreme 4.0 — C Programming</div>
+                        <div class="cert-issuer">iamneo (LPU) • Top 30 Position</div>
+                        <span class="cert-date">April 2, 2026</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="neocollab_c.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="neocollab_c.png" alt="NeoCollab Certificate" class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">⚙️</div>
+                        <div class="cert-title">Computer Programming Certification</div>
+                        <div class="cert-issuer">NeoCollab (iamneo)</div>
+                        <span class="cert-date">2026 • 150 Hours</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="infosys_ai.jpg" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="infosys_ai.jpg" alt="Infosys AI Certificate" class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🧠</div>
+                        <div class="cert-title">Introduction to Artificial Intelligence</div>
+                        <div class="cert-issuer">Infosys Springboard</div>
+                        <span class="cert-date">March 8, 2026</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="google_shopping_ads.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="google_shopping_ads.png" alt="Google AI Shopping Ads Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">📊</div>
+                        <div class="cert-title">AI-Powered Shopping Ads Certification</div>
+                        <div class="cert-issuer">Google Skillshop</div>
+                        <span class="cert-date">August 13, 2026</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="times_foundation.jpg" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="times_foundation.jpg" alt="Times Foundation Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🌍</div>
+                        <div class="cert-title">Community Development Project</div>
+                        <div class="cert-issuer">Times Foundation &amp; LPU</div>
+                        <span class="cert-date">2026</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="codecarvan_hackathon.jpg" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="codecarvan_hackathon.jpg" alt="CodeCarvan Hackathon Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🏆</div>
+                        <div class="cert-title">CodeCarvan 3.0 — Hackathon</div>
+                        <div class="cert-issuer">Coding Blocks, LPU</div>
+                        <span class="cert-date">November 14-15, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="codecarvan_participation.jpg" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="codecarvan_participation.jpg" alt="CodeCarvan Participation Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🎯</div>
+                        <div class="cert-title">CodeCarvan 3.0 — Career Growth</div>
+                        <div class="cert-issuer">Coding Blocks, LPU</div>
+                        <span class="cert-date">2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_ai_concepts.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_ai_concepts.png" alt="Microsoft AI Concepts Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🤖</div>
+                        <div class="cert-title">Introduction to AI Concepts</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">August 28, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_explore_gen_ai.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_explore_gen_ai.png" alt="Explore Generative AI Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🧠</div>
+                        <div class="cert-title">Explore Generative AI</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_ml_concepts.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_ml_concepts.png" alt="Microsoft ML Concepts Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">⚙️</div>
+                        <div class="cert-title">Introduction to Machine Learning Concepts</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">November 30, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_gen_ai_agents.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_gen_ai_agents.png" alt="Generative AI and Agents Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">💼</div>
+                        <div class="cert-title">Introduction to Generative AI &amp; Agents</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_responsible_ai.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_responsible_ai.png" alt="Explore Responsible AI Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">⚖️</div>
+                        <div class="cert-title">Explore responsible AI</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_prompt_flow.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_prompt_flow.png" alt="Microsoft Prompt Flow Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">⚙️</div>
+                        <div class="cert-title">Get started with prompt flow for LLM apps</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_azure_ai_solutions.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_azure_ai_solutions.png" alt="Plan Azure AI Solutions Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">☁️</div>
+                        <div class="cert-title">Plan and prepare to develop AI solutions on Azure</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_choose_deploy_models.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_choose_deploy_models.png" alt="Choose and Deploy Models Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">🚀</div>
+                        <div class="cert-title">Choose &amp; deploy models from Model Catalog</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_foundry_sdk.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_foundry_sdk.png" alt="Microsoft Foundry SDK Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">💻</div>
+                        <div class="cert-title">Develop an AI app with Microsoft Foundry SDK</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <a href="microsoft_foundry_rag.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img-container">
+                            <img src="microsoft_foundry_rag.png" alt="RAG Solution Microsoft Foundry Certificate"
+                                class="cert-img-preview" />
+                        </div>
+                    </a>
+                    <div class="cert-card-content">
+                        <div class="cert-icon">📂</div>
+                        <div class="cert-title">Develop a RAG-based solution with your own data</div>
+                        <div class="cert-issuer">Microsoft</div>
+                        <span class="cert-date">December 4, 2025</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="section" id="achievements">
+            <h2 class="section-title"><span>Achievements</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Highlights of my academic journey and competitive achievements</p>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="ach-icon">🏆</div>
+                    <div class="ach-content">
+                        <h4>Top 30 Position</h4>
+                        <p>Secured Top 30 position among 100+ participants in CodeXtreme 4.0 – C Programming event
+                            organized by iamneo at Lovely Professional University.</p>
+                        <span class="ach-date">2026</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="ach-icon">💻</div>
+                    <div class="ach-content">
+                        <h4>LeetCode &amp; GeeksforGeeks</h4>
+                        <p>Actively solved programming problems on LeetCode and GeeksforGeeks platforms, consistently
+                            improving problem-solving skills.</p>
+                        <span class="ach-date">2025-2026</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="ach-icon">👥</div>
+                    <div class="ach-content">
+                        <h4>Hackathon Participation</h4>
+                        <p>Participated in CodeCarvan 3.0 hackathon, demonstrating coding innovation and collaborative
+                            problem-solving abilities.</p>
+                        <span class="ach-date">November 14-15, 2025</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="ach-icon">🎖️</div>
+                    <div class="ach-content">
+                        <h4>150+ Hours of C Programming</h4>
+                        <p>Completed 150+ hours of C programming certification on NeoCollab platform.</p>
+                        <span class="ach-date">2026</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="ach-icon">🤝</div>
+                    <div class="ach-content">
+                        <h4>Community Development Project</h4>
+                        <p>Actively contributed to community-focused initiatives with Times Foundation, demonstrating
+                            leadership and social service commitment.</p>
+                        <span class="ach-date">2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <h2 class="section-title"><span>Let's Connect</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">I'm always excited to connect with developers, innovators, and fellow learners
+            </p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item"><span class="icon">✉️</span><span class="text"><a
+                                href="mailto:nitindubey24262426@gmail.com">nitindubey24262426@gmail.com</a></span></div>
+                    <div class="contact-item"><span class="icon">📱</span><span class="text"><a
+                                href="tel:+919816857794">+91-9816857794</a></span></div>
+                    <div class="contact-item"><span class="icon">📍</span><span class="text">Lovely Professional
+                            University, Punjab</span></div>
+                    <div class="contact-item"><span class="icon">🔗</span><span class="text"><a
+                                href="https://github.com/Nitin091307" target="_blank" rel="noopener"
+                                style="color:#D4AF37;text-decoration:none;">GitHub</a> &bull; <a
+                                href="https://www.linkedin.com/in/nitin-dubey-baabb937b/" target="_blank" rel="noopener"
+                                style="color:#D4AF37;text-decoration:none;">LinkedIn</a></span></div>
+                    <div class="availability-card">
+                        <h4>🚀 Currently Available For</h4>
+                        <div class="availability-badges">
+                            <span>AI/ML Projects</span>
+                            <span>Full Stack Development</span>
+                            <span>Hackathons</span>
+                            <span>Open Source</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="transmission-form">
+                    <input type="text" id="form-name" placeholder="Your Name" required />
+                    <input type="email" id="form-email" placeholder="Your Email" required />
+                    <textarea id="form-message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message ✦</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="footer">&copy; 2026 <span>Nitin Dubey</span> — Crafted with ✦ in the Universe</div>
+    </div>
+
+    <!-- Space Simulation Engine & Interactions Controller scripts -->
+    <script src="space-engine.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
